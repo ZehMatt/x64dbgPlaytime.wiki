@@ -1,6 +1,4 @@
-# NOTE
-The contents of the registers will be read from the current active thread. You can use [debugger.switchThread](https://github.com/ZehMatt/x64dbgPlaytime/wiki/Debugger#switchthread) to read registers from different threads.
-
+# Globals
 ### 64 Bit Register
 Each register can be directly accessed. Assignment and reading behave the same as on the host.
 ```lua
@@ -37,6 +35,7 @@ ebp, bp, bpl,
 esp, sp, spl, 
 eip 
 ```
+# Functions
 ### read
 Reads the register by register name.
 ```lua
@@ -52,3 +51,5 @@ Writes the register by register name.
 -- @return nothing
 registers.write(registerName, value)
 ```
+# NOTE
+The contents of the registers will be read from the current active thread. You can use [debugger.switchThread](https://github.com/ZehMatt/x64dbgPlaytime/wiki/Debugger#switchthread) to read registers from different threads.
