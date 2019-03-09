@@ -1,3 +1,4 @@
+# Functions
 ### stepIn
 Signals the debugger to step in.
 ```lua
