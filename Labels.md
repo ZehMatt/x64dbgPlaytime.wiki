@@ -1,3 +1,4 @@
+# Functions
 ### setName
 Set name of label at the specified address.
 ```lua
