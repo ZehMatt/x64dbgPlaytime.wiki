@@ -8,7 +8,8 @@ xrefs.analyze(waitForDebugger)
 ```
 ### get
 Retrieves the cross references for the specified address. When extended is set to true it will result xreference_extended
-NOTE: It is required to call analyze before otherwise will return empty results.
+
+_NOTE: It is required to call analyze before otherwise will return empty results._
 ```lua
 -- @param addr 
 -- @param [extended=false]
