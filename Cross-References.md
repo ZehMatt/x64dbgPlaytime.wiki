@@ -2,7 +2,7 @@
 ### analyze
 Analyses cross references.
 ```lua
--- @param [waitForDebugger=true] if false then it will not wait for the debugger to pause.
+-- @param [waitForDebugger=true] if false then it will not wait for the analysis to finish.
 -- @return boolean success
 xrefs.analyze(waitForDebugger)
 ```
